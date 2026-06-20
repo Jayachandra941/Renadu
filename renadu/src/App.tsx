@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { FaFacebookF, FaInstagram, FaTwitter, FaBars } from "react-icons/fa";
+import { Analytics } from "@vercel/analytics/react";
 
 const products = [
   {
@@ -294,6 +295,7 @@ export default function Home() {
         </p>
         <p>Contact: +91 9014735835</p>
       </footer>
+      <Analytics />
     </main>
   );
 }
